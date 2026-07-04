@@ -1,0 +1,50 @@
+.TH "Stack" 3 "Sat Jul 4 2026 16:59:58" "Push_swap" \" -*- nroff -*-
+.ad l
+.nh
+.SH NAME
+Stack \- Stack functions
+.PP
+ \- All the functions used to create a stack, and verify it's validity\&.  
+
+.SH SYNOPSIS
+.br
+.PP
+.SS "Functions"
+
+.in +1c
+.ti -1c
+.RI "int \fBfill_stack\fP (int argc, char **argv, \fBt_data\fP *data)"
+.br
+.ti -1c
+.RI "long \fBft_atol\fP (const char *nptr)"
+.br
+.ti -1c
+.RI "void \fBft_stackadd_back\fP (\fBt_stack\fP **stack, \fBt_stack\fP *new, size_t stack_len)"
+.br
+.ti -1c
+.RI "void \fBft_stackadd_front\fP (\fBt_stack\fP **lst, \fBt_stack\fP *new)"
+.br
+.ti -1c
+.RI "int \fBft_stackclear\fP (\fBt_data\fP *data)"
+.br
+.ti -1c
+.RI "\fBt_stack\fP * \fBft_stacklast\fP (\fBt_stack\fP *stack, size_t stack_len)"
+.br
+.ti -1c
+.RI "\fBt_stack\fP * \fBft_stacknew\fP (int content)"
+.br
+.ti -1c
+.RI "int \fBverify_arguments\fP (int argc, char **argv)"
+.br
+.ti -1c
+.RI "int \fBverify_duplicates\fP (int value, \fBt_stack\fP *data, size_t stack_len)"
+.br
+.in -1c
+.SH "Detailed Description"
+.PP 
+All the functions used to create a stack, and verify it's validity\&. 
+
+
+.SH "Author"
+.PP 
+Generated automatically by Doxygen for Push_swap from the source code\&.
